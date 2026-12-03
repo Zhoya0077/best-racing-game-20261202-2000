@@ -1,8 +1,8 @@
 # Ember Ridge GP
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff5a1f)](https://make.fun/competitions/best-racing-game-20261202-2000)
-[![prize $100](https://img.shields.io/badge/prize-%24100-2ea043)](https://make.fun/competitions/best-racing-game-20261202-2000)
-[![racing game](https://img.shields.io/badge/game-top--down%20racer-1f6feb)](https://make.fun/competitions/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Zhoya0077/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Zhoya0077/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A top-down 2D canvas racer for the make.fun bounty
 [**Make the best racing game**](https://make.fun/competitions/best-racing-game-20261202-2000)
